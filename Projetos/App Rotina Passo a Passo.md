@@ -7,7 +7,7 @@ tags: [projeto, app-rotina]
 
 **Onde está**
 - Código: `D:\claud\_tecnico\rotina-app\app` (pacote `br.gabriel.rotinapassoapasso`). Protótipo: `…\rotina-app\prototipo\base44`.
-- APKs: `…\rotina-app\apks\` (1.0 a 1.5). Web: Netlify `passo-a-passo-diario`.
+- APKs: `…\rotina-app\apks\` (1.0 a 1.6). Web: Netlify `passo-a-passo-diario`.
 - Banco: Supabase `rotina-passo-a-passo`.
 - **Abrir no VS Code:** dois cliques em `D:\claud\_tecnico\rotina-app\rotina-app.code-workspace` (abre a pasta `app`; a busca ignora `node_modules`, `dist`, build do Android e `.codegraph`).
 - **Mapa do código:** [[Mapa do código]] — comece por lá, não pelo código.
@@ -20,9 +20,11 @@ tags: [projeto, app-rotina]
 - Versões: [[Build do APK]] · [[Atualização do app]] · [[Testes do app]]
 
 ## Situação
-- Última versão: **1.5** (versionCode 15): palavra de chamar escolhida ("Erga-se"), modos criáveis, WhatsApp lido com o app fechado, áudio do WhatsApp falado como duração.
-- **Falta testar a 1.5 no celular.**
-- **Login pelo Google: feito no código em 19/12/2026** (botão "Entrar com Google" na tela de login, Supabase OAuth com PKCE; volta no navegador e no APK pelo deep link `br.gabriel.rotinapassoapasso://login-callback`). Testado no `npm run dev` até o Supabase. **Falta:** o Gabriel criar o cliente OAuth no Google Cloud e ligar o Google no Supabase (passos em [[Banco e Supabase]]); depois testar de verdade no navegador; entra no APK só na próxima versão (`npm run build` + `npx cap sync android`).
+- Última versão: **1.6** (versionCode 16, 19/12/2026): **saiu com o login pelo Google** (botão "Entrar com Google"; volta ao app pelo deep link `br.gabriel.rotinapassoapasso://login-callback`, conferido no manifesto do APK). Mesma chave de antes (`C:\Users\playg\.android\debug.keystore`, SHA-256 cc9baa80…), instala por cima da 1.5. 184 testes ok. APK em `apks\rotina-1.6.apk` (sha256 40c68c83…).
+- **Publicação da 1.6:** o Storage do Supabase (`atualizacoes`) **não aceita mais envio com a chave pública** (erro de RLS), então não dá pra repetir o caminho da 1.5 (2 partes de 40 MB + `versao-partes.json`). A 1.6 vai **no próprio site do Netlify**: pasta `publicacao-1.6\site` (página nova + `versao.json` + APK em 8 partes de 10 MB; a página junta as partes, confere o sha256 e entrega `rotina-1.6.apk`). O deploy pelo Netlify MCP precisa da aprovação do Gabriel; conferir se está no ar. O aviso de atualização dentro do app (que lê o Storage) continua mostrando a 1.5.
+- Antes da 1.6, a página do site ainda lia o `versao.json` do Storage, que estava na **1.2**.
+- **Falta testar no celular:** o login Google no APK (abrir o Google, voltar pro app logado) e a instalação por cima da 1.5.
+- Login pelo Google feito no código em 19/12/2026 e testado no navegador pelo Gabriel (funcionou; o Google já está ligado no Supabase). Detalhes em [[Banco e Supabase]].
 - **Amigos: planejado, ainda não feito** (de propósito; vem depois).
 
 ## Regras
@@ -31,7 +33,7 @@ tags: [projeto, app-rotina]
 - Antes de gastar crédito: 3 opções com custo.
 
 ## Próximos passos
-1. Testar a 1.5 no celular.
+1. Testar a 1.6 no celular (login Google no APK).
 2. Depois (só quando o Gabriel mandar): amigos · [[NutriTrack]] dentro do app · passos por voz · área financeira · versão Windows.
 
 Voltar: [[00 Início]]
