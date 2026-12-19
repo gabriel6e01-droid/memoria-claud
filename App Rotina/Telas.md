@@ -14,7 +14,7 @@ tags: [app-rotina, codigo, telas]
 | Histórico | `Historico.jsx` | dias com feito/pulei/esqueci + modos usados | HistoryDay, `logName` |
 | Assistente | `Assistente.jsx` | conversa com a IA / painel HUD | HudCore, HudPanels, `useVoice` |
 | Configurações | `Config.jsx` (279 l) | nome, tema, voz, palavra de chamar, música, modos, WhatsApp, IA (chave + "Testar a IA"), bateria, Não perturbe, atualização | ModeDialog, `gemini`, `update`, muitos `native.*` |
-| Login | `Login.jsx` | entrar, criar conta, esqueci a senha | `useAuth` |
+| Login | `Login.jsx` | entrar, criar conta, esqueci a senha, **Entrar com Google** (19/12/2026) | `useAuth` |
 
 **Depende de:** [[Banco e Supabase]] (`useRoutine`, `useAuth`), [[Lógica da rotina]], [[Componentes]], [[Voz e Erga-se]] (`useVoice`).
 **Quem depende:** só o `App.jsx`.

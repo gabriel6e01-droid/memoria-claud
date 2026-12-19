@@ -26,8 +26,15 @@ Storage público `atualizacoes/` → [[Atualização do app]].
 **Depende de:** [[Lógica da rotina]] (seed, missed, utils), Capacitor App (evento "resume").
 **Quem depende:** praticamente tudo: [[Telas]], [[Componentes]], [[Voz e Erga-se]], [[IA Gemini]] (ações aplicam pelo store), [[Alarmes]], [[Modos]].
 
-## Planejado, ainda não feito
-- **Login pelo Google**, igual ao do [[NutriTrack]] no Base44. Hoje o login é só e-mail e senha (`auth-context.jsx`). Ainda não há código para isso.
+## Login pelo Google (feito no código em 19/12/2026)
+- Arquivos: `supabase.js` (`flowType: "pkce"`), `auth-context.jsx` (`signInWithGoogle`, `oauthResult`, troca do código com `exchangeCodeForSession`, evento `appUrlOpen` no APK), `Login.jsx` (botão), `AndroidManifest.xml` (intent-filter do deep link).
+- Volta do Google: navegador = a própria página (ex.: `http://localhost:5173/`); APK = `br.gabriel.rotinapassoapasso://login-callback`.
+- **Falta (o Gabriel faz):**
+  1. Google Cloud: cliente OAuth tipo "Aplicativo da Web" com o redirecionamento `https://pyeyynueyadnhhsirrjr.supabase.co/auth/v1/callback`.
+  2. Supabase > Authentication > Providers > Google: ligar e colar o ID e o segredo.
+  3. Supabase > Authentication > URL Configuration > Redirect URLs: `http://localhost:5173/`, `br.gabriel.rotinapassoapasso://login-callback` (e o endereço do Netlify, se usar).
+  4. Testar no navegador; no APK só na próxima versão.
+- Cuidado: o PKCE vale pra todo o login (os links de e-mail também passam a voltar com `?code=`).
 
 **Cuidados**
 - **Back-end sempre junto:** campo novo precisa ir em `sync.js` (rowsOf/profileRow/pullState) e, se for coluna, no Supabase.

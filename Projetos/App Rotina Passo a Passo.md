@@ -22,6 +22,7 @@ tags: [projeto, app-rotina]
 ## Situação
 - Última versão: **1.5** (versionCode 15): palavra de chamar escolhida ("Erga-se"), modos criáveis, WhatsApp lido com o app fechado, áudio do WhatsApp falado como duração.
 - **Falta testar a 1.5 no celular.**
+- **Login pelo Google: feito no código em 19/12/2026** (botão "Entrar com Google" na tela de login, Supabase OAuth com PKCE; volta no navegador e no APK pelo deep link `br.gabriel.rotinapassoapasso://login-callback`). Testado no `npm run dev` até o Supabase. **Falta:** o Gabriel criar o cliente OAuth no Google Cloud e ligar o Google no Supabase (passos em [[Banco e Supabase]]); depois testar de verdade no navegador; entra no APK só na próxima versão (`npm run build` + `npx cap sync android`).
 - **Amigos: planejado, ainda não feito** (de propósito; vem depois).
 
 ## Regras
@@ -31,6 +32,6 @@ tags: [projeto, app-rotina]
 
 ## Próximos passos
 1. Testar a 1.5 no celular.
-2. Depois (só quando o Gabriel mandar): amigos · login pelo Google (igual ao do NutriTrack no Base44) · [[NutriTrack]] dentro do app · passos por voz · área financeira · versão Windows.
+2. Depois (só quando o Gabriel mandar): amigos · [[NutriTrack]] dentro do app · passos por voz · área financeira · versão Windows.
 
 Voltar: [[00 Início]]
