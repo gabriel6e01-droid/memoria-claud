@@ -1,11 +1,14 @@
+---
+tags: [projeto, faculdade]
+---
 # Faculdade (Agronomia)
 
-**O que é:** a disciplina de Hidráulica e Hidrologia.
+**O que é:** curso de Agronomia (aulas à noite; a saída pra faculdade às 17:30 está na rotina do [[App Rotina Passo a Passo]] e existe o modo "Faculdade" em [[Modos]]).
 
-**Onde está:** trabalho sobre uma estação elevatória para irrigação.
+**Disciplinas em andamento**
+- [[Hidráulica e Hidrologia]]: trabalho de estação elevatória pra irrigação; colinha da recuperação feita.
 
-**Situação:** a colinha da recuperação está feita.
-
-**Próximos passos:** terminar e entregar o trabalho da estação elevatória.
+**Ligações:** a rotina da faculdade e o modo Faculdade (Não perturbe + texto falado) vivem no app.
+**Próximos passos:** fechar o trabalho da estação elevatória.
 
 Voltar: [[00 Início]]
