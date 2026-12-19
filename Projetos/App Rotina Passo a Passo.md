@@ -9,6 +9,7 @@ tags: [projeto, app-rotina]
 - Código: `D:\claud\_tecnico\rotina-app\app` (pacote `br.gabriel.rotinapassoapasso`). Protótipo: `…\rotina-app\prototipo\base44`.
 - APKs: `…\rotina-app\apks\` (1.0 a 1.5). Web: Netlify `passo-a-passo-diario`.
 - Banco: Supabase `rotina-passo-a-passo`.
+- **Abrir no VS Code:** dois cliques em `D:\claud\_tecnico\rotina-app\rotina-app.code-workspace` (abre a pasta `app`; a busca ignora `node_modules`, `dist`, build do Android e `.codegraph`).
 - **Mapa do código:** [[Mapa do código]] — comece por lá, não pelo código.
 
 ## Partes do app (notas do código)
@@ -30,6 +31,6 @@ tags: [projeto, app-rotina]
 
 ## Próximos passos
 1. Testar a 1.5 no celular.
-2. Depois (só quando o Gabriel mandar): amigos · [[NutriTrack]] dentro do app · passos por voz · área financeira · versão Windows.
+2. Depois (só quando o Gabriel mandar): amigos · login pelo Google (igual ao do NutriTrack no Base44) · [[NutriTrack]] dentro do app · passos por voz · área financeira · versão Windows.
 
 Voltar: [[00 Início]]

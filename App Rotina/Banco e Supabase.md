@@ -26,6 +26,9 @@ Storage público `atualizacoes/` → [[Atualização do app]].
 **Depende de:** [[Lógica da rotina]] (seed, missed, utils), Capacitor App (evento "resume").
 **Quem depende:** praticamente tudo: [[Telas]], [[Componentes]], [[Voz e Erga-se]], [[IA Gemini]] (ações aplicam pelo store), [[Alarmes]], [[Modos]].
 
+## Planejado, ainda não feito
+- **Login pelo Google**, igual ao do [[NutriTrack]] no Base44. Hoje o login é só e-mail e senha (`auth-context.jsx`). Ainda não há código para isso.
+
 **Cuidados**
 - **Back-end sempre junto:** campo novo precisa ir em `sync.js` (rowsOf/profileRow/pullState) e, se for coluna, no Supabase.
 - O SQL das tabelas e as regras (RLS) **não estão nesta pasta**: ficam no painel do Supabase (conector Supabase do Claude).
